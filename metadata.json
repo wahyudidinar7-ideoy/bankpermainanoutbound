@@ -1,0 +1,6 @@
+{
+  "name": "PanduLuar — Bank Ide Permainan Outbound",
+  "description": "Bank ide permainan luar ruangan dan outbound untuk fasilitator lengkap dengan filter usia, durasi, alat, panduan keselamatan, langkah-langkah, dan generator permainan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
